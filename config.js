@@ -1,4 +1,4 @@
 window.BUDGET_CONFIG = {
-  url: 'https://YOUR-PROJECT.supabase.co',
+  url: ' https://xvfgt5r77k-ctrl.github.io/Linemaker_Tracker/',
   publishableKey: 'YOUR-PUBLISHABLE-KEY'
 };
